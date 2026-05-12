@@ -30,13 +30,12 @@ dependencies:
   flutter_image_compress: ^2.4.0
   dio: ^5.9.0
   retrofit: ^4.7.3
-  retrofit_generator: ^10.0.6
+  retrofit_generator: ^10.2.5
   json_annotation: ^4.9.0
   fluttertoast: ^9.0.0
   flutter_awesome_logger: ^1.2.1
   intl: ^0.20.2
   connectivity_plus: ^7.0.0
-  google_fonts: ^6.3.3
   equatable: ^2.0.7
   flutter_svg: ^2.2.3
   fl_chart: ^1.1.1
@@ -45,6 +44,9 @@ dependencies:
   shared_preferences: ^2.5.5
   jwt_decode: ^0.3.1
   bloc: ^9.2.0
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.5
+  http_mock_adapter: ^0.6.1
 
 
 
@@ -55,6 +57,9 @@ dev_dependencies:
   flutter_lints: ^5.0.0
   build_runner: ^2.9.0
   json_serializable: ^6.11.1
+  # test: any
+  # bloc_test: ^9.1.7
+  # mocktail: ^1.0.4 # Easier for mocking than mockito with code-gen
 
 
 

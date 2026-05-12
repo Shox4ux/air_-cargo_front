@@ -8,20 +8,20 @@ part of 'client_response.dart';
 
 ClientResponse _$ClientResponseFromJson(Map<String, dynamic> json) =>
     ClientResponse(
-      (json['id'] as num).toInt(),
-      (json['telegram_id'] as num).toInt(),
-      json['first_name'] as String?,
-      json['full_name'] as String?,
-      json['language'] as String?,
-      json['phone1'] as String?,
-      json['phone2'] as String?,
-      json['special_id'] as String?,
-      json['registration_step'] as String?,
-      json['is_active'] as bool?,
-      json['is_registered'] as bool?,
-      json['occupation'] as String?,
-      (json['region_id'] as num?)?.toInt(),
-      json['address'] as String?,
+      id: (json['id'] as num).toInt(),
+      telegramId: (json['telegram_id'] as num).toInt(),
+      firstName: json['first_name'] as String?,
+      fullName: json['full_name'] as String?,
+      language: json['language'] as String?,
+      phone1: json['phone1'] as String?,
+      phone2: json['phone2'] as String?,
+      specialId: json['special_id'] as String?,
+      registrationStep: json['registration_step'] as String?,
+      isActive: json['is_active'] as bool?,
+      isRegistered: json['is_registered'] as bool?,
+      occupation: json['occupation'] as String?,
+      regionId: (json['region_id'] as num?)?.toInt(),
+      address: json['address'] as String?,
     );
 
 Map<String, dynamic> _$ClientResponseToJson(ClientResponse instance) =>

@@ -19,9 +19,9 @@ class ClientResponse extends Equatable {
   final int? regionId;
   final String? address;
 
-  const ClientResponse(
-    this.id,
-    this.telegramId,
+  const ClientResponse({
+    required this.id,
+    required this.telegramId,
     this.firstName,
     this.fullName,
     this.language,
@@ -34,7 +34,12 @@ class ClientResponse extends Equatable {
     this.occupation,
     this.regionId,
     this.address,
-  );
+  });
+
+  factory ClientResponse.fromJson(Map<String, dynamic> json) =>
+      _$ClientResponseFromJson(json);
+
+  Map<String, dynamic> toJson() => _$ClientResponseToJson(this);
 
   @override
   List<Object?> get props => [id];

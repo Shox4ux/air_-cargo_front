@@ -48,4 +48,17 @@ abstract class AppStyles {
     fontFamily: "Open Sans",
     fontWeight: FontWeight.w700,
   );
+
+  static TextStyle tableTitle = TextStyle(
+    fontSize: 12,
+    color: AppColors.white2,
+    fontFamily: "Open Sans",
+    fontWeight: FontWeight.w700,
+  );
+  static TextStyle sans12White = TextStyle(
+    fontSize: 12,
+    color: AppColors.white2,
+    fontFamily: "Open Sans",
+    fontWeight: FontWeight.w500,
+  );
 }
